@@ -1,0 +1,100 @@
+<section class="contact-hero">
+  <div class="container">
+    <span class="section-tag">Contacto</span>
+    <h1>Hablemos de tu proyecto</h1>
+    <p>
+      Estamos listos para atender cotizaciones, resolver dudas y dar seguimiento
+      a tus pedidos por nuestros canales directos.
+    </p>
+  </div>
+</section>
+
+<section class="contact-main">
+  <div class="container contact-layout">
+    <div class="contact-info-card">
+      <span class="mini-tag">Atención directa</span>
+      <h2>Contáctanos por el medio que prefieras</h2>
+      <p>
+        En <strong>{{ siteData.brand }}</strong> buscamos brindarte atención rápida,
+        clara y profesional para cualquier necesidad relacionada con nuestros servicios.
+      </p>
+
+      <div class="contact-points">
+        <div class="contact-point">
+          <div class="contact-icon">💬</div>
+          <div>
+            <h3>WhatsApp</h3>
+            <p>Atención rápida para cotizaciones y seguimiento.</p>
+            <a [href]="siteData.whatsappUrl" target="_blank">Enviar mensaje</a>
+          </div>
+        </div>
+
+        <div class="contact-point">
+          <div class="contact-icon">📘</div>
+          <div>
+            <h3>Facebook</h3>
+            <p>Publicaciones, novedades y comunicación directa.</p>
+            <a [href]="siteData.facebookUrl" target="_blank">Ir a Facebook</a>
+          </div>
+        </div>
+
+        <div class="contact-point">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h3>Correo</h3>
+            <p>Información, pedidos y seguimiento profesional.</p>
+            <a [href]="siteData.emailUrl">{{ siteData.email }}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-side-card">
+      <h2>Información general</h2>
+
+      <div class="info-block">
+        <span class="label">Horario</span>
+        <p>{{ siteData.hours }}</p>
+      </div>
+
+      <div class="info-block">
+        <span class="label">Ubicación</span>
+        <p>{{ siteData.address }}</p>
+      </div>
+
+      <div class="info-block">
+        <span class="label">Especialidades</span>
+        <ul>
+          <li>Galvanizado electrolítico en barril</li>
+          <li>Galvanizado colgado</li>
+          <li>Troquelados</li>
+          <li>Enroscadora</li>
+          <li>Venta de tubería</li>
+        </ul>
+      </div>
+
+      <a class="contact-cta" [href]="siteData.whatsappUrl" target="_blank">
+        Solicitar cotización
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="contact-cta-section">
+  <div class="container">
+    <div class="contact-cta-box">
+      <div>
+        <span class="mini-tag light">GalvaForce</span>
+        <h2>Soluciones industriales con atención confiable</h2>
+        <p>
+          Contáctanos y recibe orientación directa para tu proyecto o cotización.
+        </p>
+      </div>
+
+      <div class="cta-actions">
+        <a class="btn-primary" [href]="siteData.whatsappUrl" target="_blank">WhatsApp</a>
+        <a class="btn-secondary" [href]="siteData.emailUrl">Correo</a>
+      </div>
+    </div>
+  </div>
+</section>
